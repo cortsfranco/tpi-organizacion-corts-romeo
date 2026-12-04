@@ -6,4 +6,4 @@ Repositorio del Trabajo Práctico Integrador de Organización Empresarial (TUPAD
 
 - Franco Corts-Romeo
 
-Estado del proyecto: en curso
+Estado del proyecto: Entrega 1 aprobada
