@@ -5,3 +5,5 @@ Repositorio del Trabajo Práctico Integrador de Organización Empresarial (TUPAD
 ## Integrantes
 
 - Franco Corts-Romeo
+
+Estado del proyecto: en curso
